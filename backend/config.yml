@@ -1,0 +1,37 @@
+# MongoDB Connection
+mongodb:
+  uri: mongodb://localhost:27017/telegram-clone
+  options:
+    useNewUrlParser: true
+    useUnifiedTopology: true
+
+# JWT Configuration
+jwt:
+  secret: "change-this-to-a-strong-secret"
+  expireIn: "7d"
+  refreshExpireIn: "30d"
+
+# Server
+server:
+  port: 5000
+  environment: development
+
+# Logging
+logging:
+  level: info
+  format: combined
+
+# Socket.io
+socket:
+  cors:
+    origin: 
+      - "http://localhost:3000"
+      - "http://localhost:8081"
+    methods:
+      - GET
+      - POST
+
+# Admin
+admin:
+  initialUsername: "admin"
+  # Password is created on first user registration

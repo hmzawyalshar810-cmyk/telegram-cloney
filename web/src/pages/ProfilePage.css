@@ -1,0 +1,113 @@
+.profile-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 20px;
+}
+
+.profile-container {
+  width: 100%;
+  max-width: 500px;
+}
+
+.profile-header {
+  text-align: center;
+  color: white;
+  margin-bottom: 30px;
+}
+
+.profile-header h1 {
+  font-size: 32px;
+}
+
+.profile-card {
+  background: white;
+  border-radius: 15px;
+  padding: 30px;
+  box-shadow: 0 10px 50px rgba(0, 0, 0, 0.3);
+}
+
+.profile-info {
+  margin-bottom: 30px;
+}
+
+.info-group {
+  margin-bottom: 20px;
+  padding: 15px;
+  background: #f9f9f9;
+  border-radius: 8px;
+}
+
+.info-group label {
+  display: block;
+  font-weight: bold;
+  color: #667eea;
+  margin-bottom: 8px;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+
+.info-group p {
+  font-size: 16px;
+  color: #333;
+}
+
+.verified {
+  color: #4caf50;
+  font-weight: bold;
+}
+
+.not-verified {
+  color: #f44336;
+  font-weight: bold;
+}
+
+.profile-actions {
+  display: flex;
+  gap: 10px;
+  flex-direction: column;
+}
+
+.profile-actions button {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: transform 0.2s;
+  font-size: 16px;
+}
+
+.profile-actions button:first-child {
+  background: #667eea;
+  color: white;
+}
+
+.profile-actions button:first-child:hover {
+  background: #5568d3;
+}
+
+.logout-btn {
+  background: #f44336 !important;
+  color: white !important;
+}
+
+.logout-btn:hover {
+  background: #da190b !important;
+}
+
+.profile-actions button:hover {
+  transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+  .profile-card {
+    padding: 20px;
+  }
+
+  .profile-header h1 {
+    font-size: 24px;
+  }
+}
