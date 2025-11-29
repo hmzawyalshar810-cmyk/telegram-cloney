@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/telegram-cloney/static/css/main.e7f4c29b.css",
+    "main.js": "/telegram-cloney/static/js/main.848986d8.js",
+    "index.html": "/telegram-cloney/index.html",
+    "main.e7f4c29b.css.map": "/telegram-cloney/static/css/main.e7f4c29b.css.map",
+    "main.848986d8.js.map": "/telegram-cloney/static/js/main.848986d8.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e7f4c29b.css",
+    "static/js/main.848986d8.js"
+  ]
+}
